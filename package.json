@@ -1,0 +1,21 @@
+{
+  "name": "bayangan-di-balik-tahta",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Game RPG linear Roro Jonggrang: Bayangan di Balik Tahta",
+  "author": "Lamis Fairi",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.21",
+    "vitest": "^2.1.9"
+  }
+}

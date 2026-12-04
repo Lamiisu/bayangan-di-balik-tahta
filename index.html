@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#1b1410" />
+    <title>Bayangan di Balik Tahta</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0e0a08; overflow: hidden; touch-action: none; }
+      #game { width: 100vw; height: 100vh; height: 100dvh; display: flex; align-items: center; justify-content: center; }
+      #rotate { display: none; position: fixed; inset: 0; background: #1b1410; color: #f4e9d4;
+        font-family: "Trebuchet MS", sans-serif; font-size: 20px; text-align: center;
+        align-items: center; justify-content: center; padding: 24px; z-index: 10; }
+      @media (pointer: coarse) and (orientation: portrait) { #rotate { display: flex; } }
+    </style>
+  </head>
+  <body>
+    <div id="rotate">Putar HP-mu ke posisi miring (landscape) untuk bermain.</div>
+    <div id="game"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
